@@ -7,8 +7,8 @@ I rebuilt the Accredian Enterprise landing page from the ground up using **Next.
 ---
 
 ## 🔗 Links
-- **Live Demo (Vercel):** [Add your Vercel URL here]
-- **GitHub Repository:** [Add your GitHub Repo URL here]
+- **Live Demo (Vercel):** https://accredian-website-sa24.vercel.app
+- **GitHub Repository:** https://github.com/Eshwar-Tamminidi/Accredian_Website.git
 
 ---
 
@@ -54,7 +54,7 @@ Rather than creating a single bloated page file, I deconstructed the landing pag
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/accredian-enterprise-clone.git
+   git clone https://github.com/Eshwar-Tamminidi/Accredian_Website.git
    cd accredian-enterprise-clone
    ```
 
